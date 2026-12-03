@@ -1,0 +1,6 @@
+@ProjectNotification_HostAddress = http://localhost:5088
+
+POST {{ProjectNotification_HostAddress}}/api/notification
+Accept: application/json
+Body: { "message": "Hello World!"}
+###
