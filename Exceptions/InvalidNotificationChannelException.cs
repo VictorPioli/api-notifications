@@ -1,10 +1,9 @@
-﻿namespace ProjectNotification.Exceptions
+﻿namespace ProjectNotification.Exceptions;
+
+public class InvalidNotificationChannelException: Exception
 {
-    public class InvalidNotificationChannelException: Exception
-    {
-        public InvalidNotificationChannelException(string channel): 
-            base($"O canal '{channel}' não é suportado")
-        { 
-        }
+    public InvalidNotificationChannelException(string channel): 
+        base($"O canal '{channel}' não é suportado")
+    { 
     }
 }
