@@ -30,5 +30,10 @@ public class NotificationManager
                  }
             notification.Send(message);
     }
+
+    public IEnumerable<string> GerChannels()
+    {
+        return _notification.Select(n => n.Channel).ToList();
+    }
 }
 
